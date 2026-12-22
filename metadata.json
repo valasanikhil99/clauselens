@@ -1,0 +1,6 @@
+{
+  "name": "ClauseLens",
+  "description": "AI-Powered Policy Compliance Assessment System Using Retrieval-Augmented Generation (RAG)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
